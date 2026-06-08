@@ -1,0 +1,17 @@
+{
+  "name": "atlas-backend",
+  "version": "1.0.0",
+  "description": "ATLAS – AI Construction Delay & Risk Intelligence System (backend)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^2.0.0",
+    "nanoid": "^5.0.7"
+  }
+}

@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+  color: #1c1f2a;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Thin, subtle scrollbars to keep the SaaS feel */
+*::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+*::-webkit-scrollbar-thumb {
+  background: rgba(28, 31, 42, 0.18);
+  border-radius: 999px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: rgba(28, 31, 42, 0.32);
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl bg-white shadow-card border border-black/5;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-200 active:scale-[0.98];
+  }
+  .btn-primary {
+    @apply btn bg-brand-orange text-white hover:bg-brand-orangeDark shadow-sm;
+  }
+  .btn-ghost {
+    @apply btn bg-white text-brand-navy border border-black/10 hover:bg-brand-gray;
+  }
+  .input {
+    @apply w-full rounded-xl border border-black/10 bg-white px-3.5 py-2.5 text-sm outline-none transition focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-semibold text-brand-navy/80;
+  }
+}
+
+/* Animated progress fill */
+.progress-fill {
+  transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
